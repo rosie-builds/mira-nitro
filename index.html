@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mira Nitro — Full-stack engineer &amp; interface designer</title>
+<meta name="description" content="Mira Nitro is a full-stack engineer and interface designer in Cairo. Thirteen shipped products for security, aviation, logistics, law, architecture, film and finance.">
+<meta name="theme-color" content="#EDE9E1">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Mira Nitro — Full-stack engineer &amp; interface designer">
+<meta property="og:description" content="Thirteen shipped products. Design first, build fast, ship measured.">
+<meta property="og:image" content="assets/img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="assets/fonts/InterTight-500.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/InstrumentSerif-400i.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/fonts.css">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<a class="skip" href="#work">Skip to work</a>
+<div class="grain" aria-hidden="true"></div>
+<div class="loader" id="loader" aria-hidden="true">
+  <div class="loader-inner">
+    <span class="loader-name">Mira&nbsp;Nitro</span>
+    <span class="loader-count" id="loaderCount">0</span>
+  </div>
+  <div class="loader-bar"><i id="loaderBar"></i></div>
+</div>
+<div class="cursor" id="cursor" aria-hidden="true"><span id="cursorLabel"></span></div>
+<div class="scroll-progress" aria-hidden="true"><i id="progressBar"></i></div>
+
+<header class="nav" id="nav">
+  <a class="brand" href="#top" aria-label="Mira Nitro, home">
+    <span class="brand-mark">MN</span>
+    <span class="brand-name">Mira Nitro</span>
+  </a>
+  <nav class="nav-links" aria-label="Sections">
+    <a href="#work"><span>01</span>Work</a>
+    <a href="#about"><span>02</span>About</a>
+    <a href="#process"><span>03</span>Process</a>
+    <a href="#services"><span>04</span>Services</a>
+  </nav>
+  <a class="btn btn-ghost nav-cta" href="#contact">Let&rsquo;s talk<span class="btn-arrow">↗</span></a>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="hero-grid-bg" aria-hidden="true"></div>
+    <div class="aura" id="aura" aria-hidden="true"></div>
+
+    <div class="hero-meta mono reveal">
+      <span>Portfolio — 2026</span>
+      <span class="dot-sep">/</span>
+      <span>Cairo, EG</span>
+      <span class="status"><i></i>Available for work</span>
+    </div>
+
+    <div class="hero-main">
+      <div class="hero-copy">
+        <h1 class="hero-title">
+          <span class="line"><span class="word">Mira</span></span>
+          <span class="line"><span class="word serif">Nitro</span><span class="title-dot">.</span></span>
+        </h1>
+        <p class="hero-role mono reveal">Full-stack engineer <span class="amp">+</span> interface designer</p>
+        <p class="hero-sub reveal">I take products from a blank page to a measured release: the interface, the data behind it, and the motion that makes it feel alive. Thirteen built so far.</p>
+        <div class="hero-cta reveal">
+          <a class="btn btn-solid magnetic" href="#work">Selected work <span class="btn-arrow">↓</span></a>
+          <a class="btn btn-line magnetic" href="#contact">Start a project</a>
+        </div>
+      </div>
+
+      <div class="hero-visual reveal">
+        <div class="portrait" id="portrait">
+          <img src="assets/img/portrait.jpg" alt="Portrait of Mira Nitro" width="1067" height="1067">
+          <div class="portrait-tint" aria-hidden="true"></div>
+        </div>
+        <div class="ring" aria-hidden="true">
+          <svg viewBox="0 0 200 200">
+            <defs><path id="ringPath" d="M100,100 m-74,0 a74,74 0 1,1 148,0 a74,74 0 1,1 -148,0"/></defs>
+            <text><textPath href="#ringPath">FULL-STACK ENGINEER · INTERFACE DESIGN · CAIRO · </textPath></text>
+          </svg>
+          <span class="ring-core">MN</span>
+        </div>
+        <div class="float-card">
+          <span class="float-num">13</span>
+          <span class="float-lbl">products<br>in production</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-foot">
+      <div class="hero-stats">
+        <div class="stat"><span class="stat-num" data-count="13">13</span><span class="stat-lbl">Live products</span></div>
+        <div class="stat"><span class="stat-num" data-count="9">9</span><span class="stat-lbl">Industries</span></div>
+        <div class="stat"><span class="stat-num" data-count="2">2</span><span class="stat-lbl">Languages: EN / AR</span></div>
+        <div class="stat"><span class="stat-num" data-count="100" data-suffix="%">100%</span><span class="stat-lbl">Hand-built, no templates</span></div>
+      </div>
+      <a class="scroll-cue" href="#work" aria-label="Scroll to work"><span class="mono">Scroll</span><i></i></a>
+    </div>
+  </section>
+
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span>React</span><i>✳</i><span>TypeScript</span><i>✳</i><span>Next.js</span><i>✳</i><span>Node</span><i>✳</i><span>Postgres</span><i>✳</i><span>Tailwind</span><i>✳</i><span>Motion</span><i>✳</i><span>SVG &amp; Canvas</span><i>✳</i><span>Accessibility</span><i>✳</i>
+      <span>React</span><i>✳</i><span>TypeScript</span><i>✳</i><span>Next.js</span><i>✳</i><span>Node</span><i>✳</i><span>Postgres</span><i>✳</i><span>Tailwind</span><i>✳</i><span>Motion</span><i>✳</i><span>SVG &amp; Canvas</span><i>✳</i><span>Accessibility</span><i>✳</i>
+    </div>
+  </div>
+
+  <section class="section" id="work">
+    <div class="section-head">
+      <div class="section-label mono"><span>01</span>Selected work</div>
+      <h2 class="section-title reveal">Thirteen sites,<br><em>thirteen</em> different briefs.</h2>
+      <p class="section-intro reveal">Corporate identities, product platforms and storefronts — all designed and built end to end, all live. Click any card to open the real thing.</p>
+    </div>
+
+    <div class="filters" role="group" aria-label="Filter projects">
+      <button class="chip is-active" data-filter="all">All <span>13</span></button>
+      <button class="chip" data-filter="corporate">Corporate <span>6</span></button>
+      <button class="chip" data-filter="product">Platforms <span>2</span></button>
+      <button class="chip" data-filter="commerce">Commerce <span>2</span></button>
+      <button class="chip" data-filter="culture">Culture <span>3</span></button>
+    </div>
+
+    <div class="work-grid" id="workGrid">
+      <article class="card card-wide reveal" data-cat="corporate">
+        <a class="card-link" href="https://sentinella-security.vercel.app" target="_blank" rel="noopener" data-cursor="View site">
+          <div class="shot"><img src="assets/img/work-sentinella.jpg" alt="Sentinella security company homepage" loading="lazy" width="1280" height="800"><span class="shot-badge mono">Live ↗</span></div>
+          <div class="card-body">
+            <div class="card-top"><h3>Sentinella</h3><span class="mono year">2026</span></div>
+            <p class="card-desc">A protective-services firm that had to look like the operation it sells: live response metrics, fleet status, and a briefing-style enquiry flow.</p>
+            <ul class="tags"><li>Next.js</li><li>Design system</li><li>Motion</li></ul>
+          </div>
+        </a>
+      </article>
+
+      <article class="card reveal" data-cat="corporate">
+        <a class="card-link" href="https://sidra-jet.vercel.app" target="_blank" rel="noopener" data-cursor="View site">
+          <div class="shot"><img src="assets/img/work-sidra.jpg" alt="SIDRA private jet charter homepage" loading="lazy" width="1280" height="800"><span class="shot-badge mono">Live ↗</span></div>
+          <div class="card-body">
+            <div class="card-top"><h3>SIDRA</h3><span class="mono year">2026</span></div>
+            <p class="card-desc">Charter search, empty legs and a route estimator for a jet operator whose actual product is discretion.</p>
+            <ul class="tags"><li>React</li><li>Maps</li><li>Motion</li></ul>
+          </div>
+        </a>
+      </article>
+
+      <article class="card reveal" data-cat="corporate">
+        <a class="card-link" href="https://tik-logistics.vercel.app" target="_blank" rel="noopener" data-cursor="View site">
+          <div class="shot"><img src="assets/img/work-tik.jpg" alt="TIK logistics homepage" loading="lazy" width="1280" height="800"><span class="shot-badge mono">Live ↗</span></div>
+          <div class="card-body">
+            <div class="card-top"><h3>TIK Logistics</h3><span class="mono year">2026</span></div>
+            <p class="card-desc">Cargo tracking, a three-continent network map, and freight quotes generated without a phone call.</p>
+            <ul class="tags"><li>React</li><li>Data viz</li><li>RTL</li></ul>
+          </div>
+        </a>
+      </article>
+
+      <article class="card reveal" data-cat="corporate">
+        <a class="card-link" href="https://ashford-vane.vercel.app" target="_blank" rel="noopener" data-cursor="View site">
+          <div class="shot"><img src="assets/img/work-ashford.jpg" alt="Ashford Vane law firm homepage" loading="lazy" width="1280" height="800"><span class="shot-badge mono">Live ↗</span></div>
+          <div class="card-body">
+            <div class="card-top"><h3>Ashford Vane</h3><span class="mono year">2026</span></div>
+            <p class="card-desc">An editorial site for a corporate law practice: considered typography, clear practice areas, nothing between the reader and the argument.</p>
+            <ul class="tags"><li>Next.js</li><li>Editorial</li><li>CMS-ready</li></ul>
+          </div>
+        </a>
+      </article>
+
+      <article class="card reveal" data-cat="culture">
+        <a class="card-link" href="https://plinth-plum-eight.vercel.app" target="_blank" rel="noopener" data-cursor="View site">
+          <div class="shot"><img src="assets/img/work-plinth.jpg" alt="Plinth architecture studio homepage" loading="lazy" width="1280" height="800"><span class="shot-badge mono">Live ↗</span></div>
+          <div class="card-body">
+            <div class="card-top"><h3>Plinth</h3><span class="mono year">2026</span></div>
+            <p class="card-desc">A studio site built like a monograph — full-bleed project plates, a process section, and a portfolio that stays out of the work&rsquo;s way.</p>
+            <ul class="tags"><li>React</li><li>Gallery</li><li>Motion</li></ul>
+          </div>
+        </a>
+      </article>
+
+      <article class="card reveal" data-cat="commerce">
+        <a class="card-link" href="https://hasad-ruby.vercel.app" target="_blank" rel="noopener" data-cursor="View site">
+          <div class="shot"><img src="assets/img/work-hasad.jpg" alt="Hasad agri export homepage" loading="lazy" width="1280" height="800"><span class="shot-badge mono">Live ↗</span></div>
+          <div class="card-body">
+            <div class="card-top"><h3>Hasad</h3><span class="mono year">2026</span></div>
+            <p class="card-desc">A B2B export platform: product grades, the cold-chain story, and a quote request that buyers actually finish.</p>
+            <ul class="tags"><li>Next.js</li><li>Bilingual</li><li>Forms</li></ul>
+          </div>
+        </a>
+      </article>
+
+      <article class="card reveal" data-cat="culture">
+        <a class="card-link" href="https://signal24-bice.vercel.app" target="_blank" rel="noopener" data-cursor="View site">
+          <div class="shot"><img src="assets/img/work-signal24.jpg" alt="Signal 24 film studio homepage" loading="lazy" width="1280" height="800"><span class="shot-badge mono">Live ↗</span></div>
+          <div class="card-body">
+            <div class="card-top"><h3>Signal 24</h3><span class="mono year">2026</span></div>
+            <p class="card-desc">A dark, kinetic studio site with a reel modal, a service breakdown and a filterable project archive.</p>
+            <ul class="tags"><li>React</li><li>Video</li><li>Motion</li></ul>
+          </div>
+        </a>
+      </article>
+
+      <article class="card reveal" data-cat="corporate">
+        <a class="card-link" href="https://northcroft-two.vercel.app" target="_blank" rel="noopener" data-cursor="View site">
+          <div class="shot"><img src="assets/img/work-northcroft.jpg" alt="Northcroft consulting homepage" loading="lazy" width="1280" height="800"><span class="shot-badge mono">Live ↗</span></div>
+          <div class="card-body">
+            <div class="card-top"><h3>Northcroft</h3><span class="mono year">2026</span></div>
+            <p class="card-desc">Positioning for a strategy firm, with an impact dashboard and case studies that survive a CFO&rsquo;s read.</p>
+            <ul class="tags"><li>Next.js</li><li>Charts</li><li>Editorial</li></ul>
+          </div>
+        </a>
+      </article>
+
+      <article class="card reveal" data-cat="corporate">
+        <a class="card-link" href="https://hexveil.vercel.app" target="_blank" rel="noopener" data-cursor="View site">
+          <div class="shot"><img src="assets/img/work-hexveil.jpg" alt="Hexveil cybersecurity homepage" loading="lazy" width="1280" height="800"><span class="shot-badge mono">Live ↗</span></div>
+          <div class="card-body">
+            <div class="card-top"><h3>Hexveil</h3><span class="mono year">2026</span></div>
+            <p class="card-desc">A security company that had to practise what it sells: console-grade visuals, and numbers it can defend in a room.</p>
+            <ul class="tags"><li>React</li><li>Dark UI</li><li>Motion</li></ul>
+          </div>
+        </a>
+      </article>
+
+      <article class="card reveal" data-cat="product">
+        <a class="card-link" href="https://bosla-system.vercel.app" target="_blank" rel="noopener" data-cursor="View site">
+          <div class="shot"><img src="assets/img/work-bosla.jpg" alt="Bosla production management platform homepage" loading="lazy" width="1280" height="800"><span class="shot-badge mono">Live ↗</span></div>
+          <div class="card-body">
+            <div class="card-top"><h3>Bosla</h3><span class="mono year">2026</span></div>
+            <p class="card-desc">Product site for a production-management system: the workflow loop, the two-layer architecture, and a real interface preview.</p>
+            <ul class="tags"><li>React</li><li>SVG diagrams</li><li>Product</li></ul>
+          </div>
+        </a>
+      </article>
+
+      <article class="card reveal" data-cat="product">
+        <a class="card-link" href="https://kestrel-markets-rust.vercel.app" target="_blank" rel="noopener" data-cursor="View site">
+          <div class="shot"><img src="assets/img/work-kestrel.jpg" alt="Kestrel Markets trading platform homepage" loading="lazy" width="1280" height="800"><span class="shot-badge mono">Live ↗</span></div>
+          <div class="card-body">
+            <div class="card-top"><h3>Kestrel Markets</h3><span class="mono year">2026</span></div>
+            <p class="card-desc">A markets terminal in the browser: twenty-five live instruments, real quote feeds, and charts that never fake a number.</p>
+            <ul class="tags"><li>React</li><li>Live data</li><li>Charts</li></ul>
+          </div>
+        </a>
+      </article>
+
+      <article class="card reveal" data-cat="commerce">
+        <a class="card-link" href="https://meera-hypermarket.vercel.app" target="_blank" rel="noopener" data-cursor="View site">
+          <div class="shot"><img src="assets/img/work-meera.jpg" alt="Meera hypermarket homepage" loading="lazy" width="1280" height="800"><span class="shot-badge mono">Live ↗</span></div>
+          <div class="card-body">
+            <div class="card-top"><h3>Meera</h3><span class="mono year">2026</span></div>
+            <p class="card-desc">Bilingual retail with weekly offers, a real branch map and a loyalty calculator that explains itself.</p>
+            <ul class="tags"><li>React</li><li>Maps</li><li>RTL</li></ul>
+          </div>
+        </a>
+      </article>
+
+      <article class="card reveal" data-cat="culture">
+        <a class="card-link" href="https://half-light-7777-c345.vercel.app" target="_blank" rel="noopener" data-cursor="View site">
+          <div class="shot"><img src="assets/img/work-halflight.jpg" alt="Half Light film production homepage" loading="lazy" width="1280" height="800"><span class="shot-badge mono">Live ↗</span></div>
+          <div class="card-body">
+            <div class="card-top"><h3>Half Light</h3><span class="mono year">2026</span></div>
+            <p class="card-desc">A warm, cinematic identity for a commercial production house — 2.35:1 frames, film grain, and a working showreel.</p>
+            <ul class="tags"><li>React</li><li>Motion</li><li>Video</li></ul>
+          </div>
+        </a>
+      </article>
+    </div>
+  </section>
+
+  <section class="section about" id="about">
+    <div class="about-aside">
+      <div class="section-label mono"><span>02</span>About</div>
+      <div class="about-photo reveal">
+        <img src="assets/img/portrait-sm.jpg" alt="Mira Nitro" loading="lazy" width="640" height="640">
+      </div>
+    </div>
+    <div class="about-main">
+      <h2 class="section-title reveal">Engineer&rsquo;s rigour,<br><em>designer&rsquo;s</em> eye.</h2>
+      <div class="about-text reveal">
+        <p>I&rsquo;m Mira, a full-stack engineer in Cairo. I work across the whole stack — React and TypeScript in front, Node and Postgres behind — and I care as much about a 12px spacing decision as about a database index.</p>
+        <p>Most of what I build is for companies that need to look credible and load in under two seconds: security firms, law practices, aviation brokers, logistics operators, film studios. I take the brief, design the thing, build it, deploy it, then measure it and fix what the numbers say is wrong.</p>
+        <p>Every project on this page is a real, live site — not a mockup. That&rsquo;s the only portfolio I know how to make.</p>
+      </div>
+
+      <ul class="principles">
+        <li class="reveal"><span class="mono">01</span><div><h4>Design before code</h4><p>Type, grid and motion get decided in the browser before a single component is written.</p></div></li>
+        <li class="reveal"><span class="mono">02</span><div><h4>Performance is a feature</h4><p>Self-hosted fonts, sized images, no libraries doing a job forty lines could do.</p></div></li>
+        <li class="reveal"><span class="mono">03</span><div><h4>Bilingual by default</h4><p>Arabic-first layouts, RTL mirrors and English toggles that don&rsquo;t break the grid.</p></div></li>
+        <li class="reveal"><span class="mono">04</span><div><h4>Ship, then measure</h4><p>Analytics and Core Web Vitals on day one; refinement starts the day after launch.</p></div></li>
+      </ul>
+
+      <div class="toolkit reveal">
+        <div class="tool-group"><h5 class="mono">Frontend</h5><ul><li>React</li><li>Next.js</li><li>TypeScript</li><li>Tailwind</li><li>Vite</li></ul></div>
+        <div class="tool-group"><h5 class="mono">Motion</h5><ul><li>GSAP</li><li>Framer Motion</li><li>CSS &amp; WAAPI</li><li>SVG / Canvas</li></ul></div>
+        <div class="tool-group"><h5 class="mono">Backend</h5><ul><li>Node</li><li>Express</li><li>Postgres</li><li>Supabase</li><li>REST</li></ul></div>
+        <div class="tool-group"><h5 class="mono">Craft</h5><ul><li>Figma</li><li>Design systems</li><li>Accessibility</li><li>Core Web Vitals</li></ul></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section process" id="process">
+    <div class="section-head">
+      <div class="section-label mono"><span>03</span>Process</div>
+      <h2 class="section-title reveal">Four steps,<br><em>no</em> theatre.</h2>
+    </div>
+    <div class="steps">
+      <div class="steps-line" aria-hidden="true"><svg viewBox="0 0 2 1000" preserveAspectRatio="none"><line x1="1" y1="0" x2="1" y2="1000"/></svg></div>
+      <article class="step reveal">
+        <span class="step-num mono">01</span>
+        <h3>Brief</h3>
+        <p>We agree on what the site has to do — who it convinces, what it must prove, how fast it has to load — before anyone opens a design tool.</p>
+        <span class="step-tag mono">Discovery · Scope · Success metrics</span>
+      </article>
+      <article class="step reveal">
+        <span class="step-num mono">02</span>
+        <h3>Design</h3>
+        <p>Type, colour and motion get built in the browser early, so the design is the thing that ships, not a picture of it.</p>
+        <span class="step-tag mono">Art direction · Layout · Prototype</span>
+      </article>
+      <article class="step reveal">
+        <span class="step-num mono">03</span>
+        <h3>Build</h3>
+        <p>Typed components, real content, honest data. Responsive from 320px up, keyboard-navigable, bilingual where it matters.</p>
+        <span class="step-tag mono">Front end · API · CMS · RTL</span>
+      </article>
+      <article class="step reveal">
+        <span class="step-num mono">04</span>
+        <h3>Ship</h3>
+        <p>Deploy, watch the numbers, fix what they show. Live is the only state that counts as finished.</p>
+        <span class="step-tag mono">Deploy · Analytics · Iteration</span>
+      </article>
+    </div>
+  </section>
+
+  <section class="section services" id="services">
+    <div class="section-head">
+      <div class="section-label mono"><span>04</span>Services</div>
+      <h2 class="section-title reveal">What I&rsquo;m <em>hired</em> for.</h2>
+    </div>
+    <div class="service-grid">
+      <article class="service reveal">
+        <div class="service-icon" aria-hidden="true">
+          <svg viewBox="0 0 48 48"><rect x="4" y="8" width="40" height="28" rx="3"/><path d="M4 36h40M16 44h16"/><path d="M14 18l5 5-5 5M24 28h8"/></svg>
+        </div>
+        <h3>Product engineering</h3>
+        <p>Full-stack builds: React and Next front ends, Node and Postgres behind them, auth, dashboards and third-party integrations.</p>
+      </article>
+      <article class="service reveal">
+        <div class="service-icon" aria-hidden="true">
+          <svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="8"/><path d="M24 4v8M24 36v8M4 24h8M36 24h8M9 9l6 6M33 33l6 6M39 9l-6 6M15 33l-6 6"/></svg>
+        </div>
+        <h3>Interface &amp; motion</h3>
+        <p>Type systems, layout, scroll choreography and SVG or canvas animation that serves the content instead of decorating it.</p>
+      </article>
+      <article class="service reveal">
+        <div class="service-icon" aria-hidden="true">
+          <svg viewBox="0 0 48 48"><rect x="6" y="6" width="15" height="15" rx="2"/><rect x="27" y="6" width="15" height="15" rx="2"/><rect x="6" y="27" width="15" height="15" rx="2"/><path d="M27 34.5h15M34.5 27v15"/></svg>
+        </div>
+        <h3>Design systems</h3>
+        <p>Tokens, components and documentation, so a team can keep shipping consistent work without me in the room.</p>
+      </article>
+      <article class="service reveal">
+        <div class="service-icon" aria-hidden="true">
+          <svg viewBox="0 0 48 48"><path d="M6 36l10-14 8 10 6-8 12 12"/><circle cx="34" cy="12" r="5"/><path d="M6 42h36"/></svg>
+        </div>
+        <h3>Performance &amp; access</h3>
+        <p>Core Web Vitals, Arabic and RTL support, keyboard and screen-reader passes — the boring work that makes a site hold up.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="contact-inner">
+      <div class="section-label mono"><span>05</span>Contact</div>
+      <h2 class="contact-title reveal">Have a brief?<br><em>Let&rsquo;s make it live.</em></h2>
+      <div class="contact-row">
+        <a class="contact-mail magnetic" href="mailto:hello@miranitro.dev">hello@miranitro.dev<span class="btn-arrow">↗</span></a>
+        <p class="contact-note reveal">Open to freelance projects and full-time roles.<br>Usually replies within a day, Cairo time (GMT+2).</p>
+      </div>
+      <div class="contact-meta">
+        <span class="mono">Cairo, Egypt</span>
+        <span class="mono">English / العربية</span>
+        <span class="mono">Available now</span>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="footer-top">
+    <a class="brand" href="#top"><span class="brand-mark">MN</span><span class="brand-name">Mira Nitro</span></a>
+    <nav aria-label="Footer"><a href="#work">Work</a><a href="#about">About</a><a href="#process">Process</a><a href="#contact">Contact</a></nav>
+    <a class="to-top" href="#top">Back to top <span>↑</span></a>
+  </div>
+  <div class="footer-bottom">
+    <span class="mono">© 2026 Mira Nitro — vanilla JS, self-hosted type, and too much attention to spacing.</span>
+    <span class="mono">Concept portfolio: the persona is fictional; every site linked here is real and live.</span>
+  </div>
+</footer>
+
+<noscript><style>.loader{display:none}.reveal{opacity:1!important;transform:none!important}.word{transform:none!important}</style></noscript>
+<script src="js/app.js"></script>
+</body>
+</html>
