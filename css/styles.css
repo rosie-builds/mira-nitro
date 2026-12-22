@@ -672,3 +672,19 @@ section[id]{scroll-margin-top:86px}
   .float-card{padding:8px 11px}
   .float-num{font-size:24px}
 }
+
+/* ---------- desktop: larger imagery ---------- */
+@media (min-width:1121px){
+  :root{--maxw:1720px;--pad:clamp(26px,3vw,56px)}
+  .hero-main{grid-template-columns:minmax(0,1fr) minmax(0,1.02fr)}
+  .portrait-stage{width:min(100%,540px)}
+  .portrait{aspect-ratio:1/1}
+  .saturn{width:128%}
+  .work-grid{gap:clamp(24px,2.6vw,44px);row-gap:clamp(34px,4.2vw,66px)}
+  .shot{aspect-ratio:var(--shot-ar,3/2)}
+  .card-wide .shot{aspect-ratio:var(--shot-ar,1.8)}
+}
+
+@media (min-width:1600px){
+  .portrait-stage{width:min(100%,620px)}
+}
