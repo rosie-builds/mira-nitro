@@ -253,7 +253,7 @@ h1,h2,h3,h4,h5,p{margin:0}
   animation:floaty 6s ease-in-out infinite;
 }
 .float-num{font-family:var(--font-serif);font-style:italic;font-size:30px;line-height:.9;color:var(--accent)}
-.float-lbl{font-family:var(--font-mono);font-size:9px;line-height:1.4;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.float-lbl{font-family:var(--font-mono);font-size:9px;line-height:1.4;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);white-space:nowrap}
 @keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
 
 .hero-foot{
