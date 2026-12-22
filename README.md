@@ -1,6 +1,6 @@
 # Mira Nitro — portfolio
 
-A personal portfolio for a full-stack engineer and interface designer: English-first, motion-led, and built around thirteen live client sites rather than mockups.
+A personal portfolio for a full-stack engineer and interface designer: English-first, motion-led, and built around twenty live client sites rather than mockups.
 
 **Live:** https://mira-nitro.vercel.app
 
@@ -14,7 +14,7 @@ A personal portfolio for a full-stack engineer and interface designer: English-f
 - **Light and dark theme** — one toggle in the nav, a knob that slides between a sun and a moon. The choice is saved in `localStorage`, otherwise it follows the OS preference, and it is applied before first paint so there is no flash. The dark palette flips the paper and ink tokens while keeping the same single electric blue.
 - **Skills** — eighteen tools in three columns (Frontend / Backend & data / Craft & delivery) with bars that fill on scroll, a chip cloud of eighteen more, and a "right now" card.
 - **Kinetic hero** — split-line type reveal, multiply-blended portrait cutout, mouse parallax, scroll parallax on the portrait stage, orbiting dots, floating stat card and a soft accent aura.
-- **Thirteen project cards** with real screenshots of the live sites, sector filters (Corporate / Platforms / Commerce / Culture), cursor-following 3D tilt, a light sweep on hover and a custom "View site" cursor.
+- **Twenty project cards** with real screenshots of the live sites, sector filters (Corporate / Platforms / Commerce / Culture / Education / Health), cursor-following 3D tilt, a light sweep on hover and a custom "View site" cursor.
 - **Two marquees** — the tech strip, and a reversed serif band of the industries worked in.
 - **About** — sticky portrait, principles list.
 - **Process** — four steps over a hairline that draws itself as you scroll.
@@ -46,6 +46,13 @@ More mobile views: [work](screenshots/mobile-02-work.jpg) · [skills](screenshot
 
 | Project | Sector | Live site |
 | --- | --- | --- |
+| Aurelia University | Higher education | https://aurelia-uni.vercel.app |
+| Meridian Health | Academic medical centre | https://meridian-health-delta.vercel.app |
+| NĀDA | Beauty & skincare store | https://nada-beauty.vercel.app |
+| Serein Beauty House | Spa & beauty house | https://serein-beauty.vercel.app |
+| Orla & Ivy | Fine jewellery store | https://orla-ivy.vercel.app |
+| Serein Skincare | Skincare store | https://serein-lime.vercel.app |
+| Paper Petal | Stationery store | https://paper-petal-rho.vercel.app |
 | Sentinella | Protective services | https://sentinella-security.vercel.app |
 | SIDRA | Private aviation | https://sidra-jet.vercel.app |
 | TIK Logistics | Freight & logistics | https://tik-logistics.vercel.app |
@@ -79,7 +86,7 @@ index.html          markup + project data
 css/fonts.css       self-hosted @font-face declarations
 css/styles.css      design tokens, themes, layout, motion
 js/app.js           loader, theme, reveals, filters, cursor, parallax
-assets/img/         portrait, 13 project screenshots, OG image
+assets/img/         portrait, 20 project screenshots, OG image
 assets/fonts/       woff2 files
 screenshots/        README screenshots
 ```
