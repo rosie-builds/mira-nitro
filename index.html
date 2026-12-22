@@ -4,18 +4,19 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Mira Nitro — Full-stack engineer &amp; interface designer</title>
-<meta name="description" content="Mira Nitro is a full-stack engineer and interface designer in Cairo. Thirteen shipped products for security, aviation, logistics, law, architecture, film and finance.">
-<meta name="theme-color" content="#EDE9E1">
+<meta name="description" content="Mira Nitro is a full-stack engineer and interface designer in Cairo. Thirteen live sites for security, aviation, logistics, law, architecture, film and finance.">
+<meta name="theme-color" content="#EDE9E1" id="themeColor">
+<script>(function(){try{var s=localStorage.getItem('mn-theme');var d=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches;document.documentElement.setAttribute('data-theme',s==='dark'||s==='light'?s:(d?'dark':'light'));}catch(e){document.documentElement.setAttribute('data-theme','light');}})();</script>
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Mira Nitro — Full-stack engineer &amp; interface designer">
-<meta property="og:description" content="Thirteen shipped products. Design first, build fast, ship measured.">
+<meta property="og:description" content="Thirteen live sites. Design first, build fast, ship measured.">
 <meta property="og:image" content="assets/img/og.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="assets/fonts/InterTight-500.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/InstrumentSerif-400i.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="css/fonts.css">
-<link rel="stylesheet" href="css/styles.css">
+<link rel="stylesheet" href="css/fonts.css?v=2">
+<link rel="stylesheet" href="css/styles.css?v=5">
 </head>
 <body>
 <a class="skip" href="#work">Skip to work</a>
@@ -38,10 +39,18 @@
   <nav class="nav-links" aria-label="Sections">
     <a href="#work"><span>01</span>Work</a>
     <a href="#about"><span>02</span>About</a>
-    <a href="#process"><span>03</span>Process</a>
-    <a href="#services"><span>04</span>Services</a>
+    <a href="#skills"><span>03</span>Skills</a>
+    <a href="#process"><span>04</span>Process</a>
+    <a href="#services"><span>05</span>Services</a>
   </nav>
-  <a class="btn btn-ghost nav-cta" href="#contact">Let&rsquo;s talk<span class="btn-arrow">↗</span></a>
+  <div class="nav-actions">
+    <button class="theme-toggle" id="themeToggle" type="button" aria-pressed="false" aria-label="Switch to dark theme" title="Dark mode">
+      <span class="tt-sun" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="12" cy="12" r="4.1"/><path d="M12 2.4v2.3M12 19.3v2.3M2.4 12h2.3M19.3 12h2.3M5.2 5.2l1.6 1.6M17.2 17.2l1.6 1.6M18.8 5.2l-1.6 1.6M6.8 17.2l-1.6 1.6"/></svg></span>
+      <span class="tt-moon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20.2 14.6A8.6 8.6 0 0 1 9.4 3.8 8.7 8.7 0 1 0 20.2 14.6Z"/></svg></span>
+      <i class="tt-knob" aria-hidden="true"></i>
+    </button>
+    <a class="btn btn-ghost nav-cta" href="#contact">Let&rsquo;s talk<span class="btn-arrow">↗</span></a>
+  </div>
 </header>
 
 <main id="top">
@@ -63,7 +72,7 @@
           <span class="line"><span class="word serif">Nitro</span><span class="title-dot">.</span></span>
         </h1>
         <p class="hero-role mono reveal">Full-stack engineer <span class="amp">+</span> interface designer</p>
-        <p class="hero-sub reveal">I take products from a blank page to a measured release: the interface, the data behind it, and the motion that makes it feel alive. Thirteen built so far.</p>
+        <p class="hero-sub reveal">I take products from a blank page to a measured release: the interface, the data behind it, and the motion that makes it feel alive. Thirteen live sites so far.</p>
         <div class="hero-cta reveal">
           <a class="btn btn-solid magnetic" href="#work">Selected work <span class="btn-arrow">↓</span></a>
           <a class="btn btn-line magnetic" href="#contact">Start a project</a>
@@ -71,27 +80,47 @@
       </div>
 
       <div class="hero-visual reveal">
-        <div class="portrait" id="portrait">
-          <img src="assets/img/portrait.jpg" alt="Portrait of Mira Nitro" width="1067" height="1067">
-          <div class="portrait-tint" aria-hidden="true"></div>
-        </div>
-        <div class="ring" aria-hidden="true">
-          <svg viewBox="0 0 200 200">
-            <defs><path id="ringPath" d="M100,100 m-74,0 a74,74 0 1,1 148,0 a74,74 0 1,1 -148,0"/></defs>
-            <text><textPath href="#ringPath">FULL-STACK ENGINEER · INTERFACE DESIGN · CAIRO · </textPath></text>
-          </svg>
-          <span class="ring-core">MN</span>
-        </div>
-        <div class="float-card">
-          <span class="float-num">13</span>
-          <span class="float-lbl">products<br>in production</span>
+        <div class="portrait-stage" id="stage">
+          <div class="saturn saturn-back" aria-hidden="true">
+            <div class="plane plane-a">
+              <span class="orbit orbit-1"></span>
+              <span class="orbit orbit-2"></span>
+              <span class="orbit orbit-3"></span>
+              <span class="orbiter"><i class="dot"></i></span>
+              <span class="orbiter orbiter-alt"><i class="dot dot-sm"></i></span>
+            </div>
+          </div>
+
+          <div class="portrait" id="portrait">
+            <img src="assets/img/portrait.jpg" alt="Portrait of Mira Nitro" width="1067" height="1067">
+            <div class="portrait-tint" aria-hidden="true"></div>
+            <div class="portrait-sheen" aria-hidden="true"></div>
+            <span class="portrait-mark" aria-hidden="true">MN</span>
+          </div>
+
+          <div class="saturn saturn-front" aria-hidden="true">
+            <div class="plane plane-a">
+              <span class="orbit orbit-1"></span>
+              <span class="orbit orbit-2"></span>
+              <span class="orbit orbit-3"></span>
+              <span class="orbiter"><i class="dot"></i></span>
+              <span class="orbiter orbiter-alt"><i class="dot dot-sm"></i></span>
+            </div>
+          </div>
+
+          <div class="stage-shadow" aria-hidden="true"></div>
+
+          <div class="float-card">
+            <span class="float-num">13</span>
+            <span class="float-lbl">live sites<br>shipped</span>
+          </div>
         </div>
       </div>
     </div>
 
     <div class="hero-foot">
       <div class="hero-stats">
-        <div class="stat"><span class="stat-num" data-count="13">13</span><span class="stat-lbl">Live products</span></div>
+        <div class="stat"><span class="stat-num" data-count="13">13</span><span class="stat-lbl">Live sites</span></div>
         <div class="stat"><span class="stat-num" data-count="9">9</span><span class="stat-lbl">Industries</span></div>
         <div class="stat"><span class="stat-num" data-count="2">2</span><span class="stat-lbl">Languages: EN / AR</span></div>
         <div class="stat"><span class="stat-num" data-count="100" data-suffix="%">100%</span><span class="stat-lbl">Hand-built, no templates</span></div>
@@ -104,6 +133,13 @@
     <div class="marquee-track">
       <span>React</span><i>✳</i><span>TypeScript</span><i>✳</i><span>Next.js</span><i>✳</i><span>Node</span><i>✳</i><span>Postgres</span><i>✳</i><span>Tailwind</span><i>✳</i><span>Motion</span><i>✳</i><span>SVG &amp; Canvas</span><i>✳</i><span>Accessibility</span><i>✳</i>
       <span>React</span><i>✳</i><span>TypeScript</span><i>✳</i><span>Next.js</span><i>✳</i><span>Node</span><i>✳</i><span>Postgres</span><i>✳</i><span>Tailwind</span><i>✳</i><span>Motion</span><i>✳</i><span>SVG &amp; Canvas</span><i>✳</i><span>Accessibility</span><i>✳</i>
+    </div>
+  </div>
+
+  <div class="marquee marquee-rev" aria-hidden="true">
+    <div class="marquee-track rev">
+      <span>Security</span><i>✳</i><span>Aviation</span><i>✳</i><span>Logistics</span><i>✳</i><span>Law</span><i>✳</i><span>Architecture</span><i>✳</i><span>Agri export</span><i>✳</i><span>Film</span><i>✳</i><span>Consulting</span><i>✳</i><span>Cyber</span><i>✳</i><span>Markets</span><i>✳</i><span>Retail</span><i>✳</i>
+      <span>Security</span><i>✳</i><span>Aviation</span><i>✳</i><span>Logistics</span><i>✳</i><span>Law</span><i>✳</i><span>Architecture</span><i>✳</i><span>Agri export</span><i>✳</i><span>Film</span><i>✳</i><span>Consulting</span><i>✳</i><span>Cyber</span><i>✳</i><span>Markets</span><i>✳</i><span>Retail</span><i>✳</i>
     </div>
   </div>
 
@@ -238,7 +274,7 @@
           <div class="shot"><img src="assets/img/work-kestrel.jpg" alt="Kestrel Markets trading platform homepage" loading="lazy" width="1280" height="800"><span class="shot-badge mono">Live ↗</span></div>
           <div class="card-body">
             <div class="card-top"><h3>Kestrel Markets</h3><span class="mono year">2026</span></div>
-            <p class="card-desc">A markets terminal in the browser: twenty-five live instruments, real quote feeds, and charts that never fake a number.</p>
+            <p class="card-desc">A markets terminal in the browser: twenty-five instruments, sourced quotes, and a labeled simulation wherever a live feed is unavailable.</p>
             <ul class="tags"><li>React</li><li>Live data</li><li>Charts</li></ul>
           </div>
         </a>
@@ -290,18 +326,68 @@
         <li class="reveal"><span class="mono">04</span><div><h4>Ship, then measure</h4><p>Analytics and Core Web Vitals on day one; refinement starts the day after launch.</p></div></li>
       </ul>
 
-      <div class="toolkit reveal">
-        <div class="tool-group"><h5 class="mono">Frontend</h5><ul><li>React</li><li>Next.js</li><li>TypeScript</li><li>Tailwind</li><li>Vite</li></ul></div>
-        <div class="tool-group"><h5 class="mono">Motion</h5><ul><li>GSAP</li><li>Framer Motion</li><li>CSS &amp; WAAPI</li><li>SVG / Canvas</li></ul></div>
-        <div class="tool-group"><h5 class="mono">Backend</h5><ul><li>Node</li><li>Express</li><li>Postgres</li><li>Supabase</li><li>REST</li></ul></div>
-        <div class="tool-group"><h5 class="mono">Craft</h5><ul><li>Figma</li><li>Design systems</li><li>Accessibility</li><li>Core Web Vitals</li></ul></div>
+    </div>
+  </section>
+
+  <section class="section skills" id="skills">
+    <div class="section-head">
+      <div class="section-label mono"><span>03</span>Skills</div>
+      <h2 class="section-title reveal">Eighteen tools,<br><em>one</em> way of working.</h2>
+      <p class="section-intro reveal">The stack I actually reach for, grouped by where it sits in a build. The bars are self-assessment, not a certificate.</p>
+    </div>
+
+    <div class="skills-wrap">
+      <div class="skill-col reveal">
+        <h3 class="skill-col-title mono">Frontend</h3>
+        <ul class="skill-list">
+          <li class="skill"><span class="skill-name">React &amp; Next.js</span><span class="skill-val mono">95</span><span class="skill-bar"><i style="--v:95%"></i></span></li>
+          <li class="skill"><span class="skill-name">TypeScript</span><span class="skill-val mono">93</span><span class="skill-bar"><i style="--v:93%"></i></span></li>
+          <li class="skill"><span class="skill-name">Tailwind &amp; CSS architecture</span><span class="skill-val mono">90</span><span class="skill-bar"><i style="--v:90%"></i></span></li>
+          <li class="skill"><span class="skill-name">Motion — GSAP, Framer, WAAPI</span><span class="skill-val mono">88</span><span class="skill-bar"><i style="--v:88%"></i></span></li>
+          <li class="skill"><span class="skill-name">Accessibility &amp; ARIA</span><span class="skill-val mono">85</span><span class="skill-bar"><i style="--v:85%"></i></span></li>
+          <li class="skill"><span class="skill-name">SVG &amp; Canvas</span><span class="skill-val mono">82</span><span class="skill-bar"><i style="--v:82%"></i></span></li>
+        </ul>
       </div>
+      <div class="skill-col reveal">
+        <h3 class="skill-col-title mono">Backend &amp; data</h3>
+        <ul class="skill-list">
+          <li class="skill"><span class="skill-name">Node &amp; Express</span><span class="skill-val mono">90</span><span class="skill-bar"><i style="--v:90%"></i></span></li>
+          <li class="skill"><span class="skill-name">REST &amp; API design</span><span class="skill-val mono">88</span><span class="skill-bar"><i style="--v:88%"></i></span></li>
+          <li class="skill"><span class="skill-name">Postgres &amp; SQL</span><span class="skill-val mono">86</span><span class="skill-bar"><i style="--v:86%"></i></span></li>
+          <li class="skill"><span class="skill-name">Supabase &amp; row-level security</span><span class="skill-val mono">84</span><span class="skill-bar"><i style="--v:84%"></i></span></li>
+          <li class="skill"><span class="skill-name">Auth &amp; sessions</span><span class="skill-val mono">82</span><span class="skill-bar"><i style="--v:82%"></i></span></li>
+          <li class="skill"><span class="skill-name">Stripe &amp; payments</span><span class="skill-val mono">78</span><span class="skill-bar"><i style="--v:78%"></i></span></li>
+        </ul>
+      </div>
+      <div class="skill-col reveal">
+        <h3 class="skill-col-title mono">Craft &amp; delivery</h3>
+        <ul class="skill-list">
+          <li class="skill"><span class="skill-name">Design systems</span><span class="skill-val mono">92</span><span class="skill-bar"><i style="--v:92%"></i></span></li>
+          <li class="skill"><span class="skill-name">Figma &amp; prototyping</span><span class="skill-val mono">90</span><span class="skill-bar"><i style="--v:90%"></i></span></li>
+          <li class="skill"><span class="skill-name">Arabic &amp; RTL interfaces</span><span class="skill-val mono">89</span><span class="skill-bar"><i style="--v:89%"></i></span></li>
+          <li class="skill"><span class="skill-name">Vercel &amp; GitHub Actions</span><span class="skill-val mono">87</span><span class="skill-bar"><i style="--v:87%"></i></span></li>
+          <li class="skill"><span class="skill-name">Core Web Vitals</span><span class="skill-val mono">86</span><span class="skill-bar"><i style="--v:86%"></i></span></li>
+          <li class="skill"><span class="skill-name">Playwright &amp; testing</span><span class="skill-val mono">76</span><span class="skill-bar"><i style="--v:76%"></i></span></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="skills-foot">
+      <div class="skill-chips reveal">
+        <h3 class="mono">Also in the bag</h3>
+        <ul><li>Vite</li><li>Zustand</li><li>Prisma</li><li>Drizzle</li><li>Redis</li><li>tRPC</li><li>Mapbox GL</li><li>Three.js</li><li>Lenis</li><li>Sanity</li><li>Resend</li><li>Cloudflare</li><li>Docker</li><li>n8n</li><li>OpenAI API</li><li>PWA &amp; service workers</li><li>Lighthouse CI</li><li>Storybook</li></ul>
+      </div>
+      <aside class="skill-now reveal">
+        <span class="mono">Right now</span>
+        <p>Rust for a market-data side project, WebGPU for a particle field I keep rewriting, and a design-system audit for a fintech client.</p>
+        <span class="skill-now-tag mono">Open to freelance builds</span>
+      </aside>
     </div>
   </section>
 
   <section class="section process" id="process">
     <div class="section-head">
-      <div class="section-label mono"><span>03</span>Process</div>
+      <div class="section-label mono"><span>04</span>Process</div>
       <h2 class="section-title reveal">Four steps,<br><em>no</em> theatre.</h2>
     </div>
     <div class="steps">
@@ -335,7 +421,7 @@
 
   <section class="section services" id="services">
     <div class="section-head">
-      <div class="section-label mono"><span>04</span>Services</div>
+      <div class="section-label mono"><span>05</span>Services</div>
       <h2 class="section-title reveal">What I&rsquo;m <em>hired</em> for.</h2>
     </div>
     <div class="service-grid">
@@ -372,7 +458,7 @@
 
   <section class="contact" id="contact">
     <div class="contact-inner">
-      <div class="section-label mono"><span>05</span>Contact</div>
+      <div class="section-label mono"><span>06</span>Contact</div>
       <h2 class="contact-title reveal">Have a brief?<br><em>Let&rsquo;s make it live.</em></h2>
       <div class="contact-row">
         <a class="contact-mail magnetic" href="mailto:hello@miranitro.dev">hello@miranitro.dev<span class="btn-arrow">↗</span></a>
@@ -390,7 +476,7 @@
 <footer class="footer">
   <div class="footer-top">
     <a class="brand" href="#top"><span class="brand-mark">MN</span><span class="brand-name">Mira Nitro</span></a>
-    <nav aria-label="Footer"><a href="#work">Work</a><a href="#about">About</a><a href="#process">Process</a><a href="#contact">Contact</a></nav>
+    <nav aria-label="Footer"><a href="#work">Work</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#process">Process</a><a href="#contact">Contact</a></nav>
     <a class="to-top" href="#top">Back to top <span>↑</span></a>
   </div>
   <div class="footer-bottom">
@@ -399,7 +485,7 @@
   </div>
 </footer>
 
-<noscript><style>.loader{display:none}.reveal{opacity:1!important;transform:none!important}.word{transform:none!important}</style></noscript>
-<script src="js/app.js"></script>
+<noscript><style>.loader{display:none}.reveal{opacity:1!important;transform:none!important}.word{transform:none!important}.tw>i{transform:none!important}.skill-bar i{width:var(--v)!important}</style></noscript>
+<script src="js/app.js?v=5"></script>
 </body>
 </html>

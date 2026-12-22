@@ -10,29 +10,37 @@ A personal portfolio for a full-stack engineer and interface designer: English-f
 
 ## What's in it
 
-- **Kinetic hero** — split-line type reveal, a portrait that blends into the page (multiply-blended cutout), rotating mono badge, mouse parallax and a soft accent aura.
-- **Thirteen project cards** with real screenshots of the live sites, sector filters (Corporate / Platforms / Commerce / Culture), hover zoom and a custom "View site" cursor.
-- **About** — sticky portrait, principles list, toolkit grid.
+- **Saturn rings around the portrait** — a tilted ring system drawn in CSS (three hairline orbits plus an electric-blue band), split into a back half and a front half so the rings pass behind the photo at the top and in front of it at the bottom. Two dots orbit the outer rings, the whole plane breathes, and a soft ellipse shadow grounds the portrait.
+- **Light and dark theme** — one toggle in the nav, a knob that slides between a sun and a moon. The choice is saved in `localStorage`, otherwise it follows the OS preference, and it is applied before first paint so there is no flash. The dark palette flips the paper and ink tokens while keeping the same single electric blue.
+- **Skills** — eighteen tools in three columns (Frontend / Backend & data / Craft & delivery) with bars that fill on scroll, a chip cloud of eighteen more, and a "right now" card.
+- **Kinetic hero** — split-line type reveal, multiply-blended portrait cutout, mouse parallax, scroll parallax on the portrait stage, orbiting dots, floating stat card and a soft accent aura.
+- **Thirteen project cards** with real screenshots of the live sites, sector filters (Corporate / Platforms / Commerce / Culture), cursor-following 3D tilt, a light sweep on hover and a custom "View site" cursor.
+- **Two marquees** — the tech strip, and a reversed serif band of the industries worked in.
+- **About** — sticky portrait, principles list.
 - **Process** — four steps over a hairline that draws itself as you scroll.
 - **Services** — four capability cards with line icons.
 - **Contact** — inverted dark panel; the nav switches to dark mode as it passes over it.
-- **Motion layer** — loader with a counter, scroll progress bar, staggered scroll reveals, animated stat counters, magnetic buttons, infinite marquee. Everything respects `prefers-reduced-motion`.
+- **Motion layer** — loader with a counter, scroll progress bar, word-by-word section titles, staggered scroll reveals, animated stat counters, magnetic buttons, animated section labels. Everything respects `prefers-reduced-motion`.
 
 ## Screenshots
 
-| Work | About |
+| Hero | Dark theme |
 | --- | --- |
-| ![Work section](screenshots/desktop-02-work.jpg) | ![About section](screenshots/desktop-04-about.jpg) |
+| ![Hero](screenshots/desktop-01-hero.jpg) | ![Dark theme](screenshots/desktop-07-dark.jpg) |
 
-| Work grid | Process |
+| Work | Skills |
 | --- | --- |
-| ![Work grid](screenshots/desktop-03-work-grid.jpg) | ![Process](screenshots/desktop-05-process.jpg) |
+| ![Work](screenshots/desktop-02-work.jpg) | ![Skills](screenshots/desktop-03-skills.jpg) |
 
-| Contact | Mobile |
+| About | Process |
+| --- | --- |
+| ![About](screenshots/desktop-04-about.jpg) | ![Process](screenshots/desktop-05-process.jpg) |
+
+| Contact | Mobile hero |
 | --- | --- |
 | ![Contact](screenshots/desktop-06-contact.jpg) | ![Mobile hero](screenshots/mobile-01-hero.jpg) |
 
-More mobile views: [work](screenshots/mobile-02-work.jpg) · [about](screenshots/mobile-03-about.jpg) · [contact](screenshots/mobile-04-contact.jpg)
+More mobile views: [work](screenshots/mobile-02-work.jpg) · [skills](screenshots/mobile-03-skills.jpg) · [contact](screenshots/mobile-04-contact.jpg)
 
 ## The projects shown
 
@@ -48,7 +56,7 @@ More mobile views: [work](screenshots/mobile-02-work.jpg) · [about](screenshots
 | Northcroft | Strategy consulting | https://northcroft-two.vercel.app |
 | Hexveil | Cybersecurity | https://hexveil.vercel.app |
 | Bosla | Production management platform | https://bosla-system.vercel.app |
-| Kestrel Markets | Trading platform | https://kestrel-markets-rust.vercel.app |
+| Kestrel Markets | Trading platform concept | https://kestrel-markets-rust.vercel.app |
 | Meera | Hypermarket | https://meera-hypermarket.vercel.app |
 | Half Light | Film production | https://half-light-7777-c345.vercel.app |
 
@@ -57,7 +65,9 @@ More mobile views: [work](screenshots/mobile-02-work.jpg) · [about](screenshots
 Static HTML, CSS and vanilla JS — no framework, no build step.
 
 - Self-hosted variable fonts (Inter Tight, Instrument Serif, JetBrains Mono), subset to Latin: 237 KB total.
-- IntersectionObserver for reveals, counters and the process line; `requestAnimationFrame` for the cursor and parallax.
+- Theme: CSS custom properties on `[data-theme]`, an inline head script that sets the attribute before paint, `localStorage` persistence and a short global colour transition when switching.
+- Rings: absolutely positioned planes with `rotate() scaleY()` to fake the tilt, `clip-path` to split front and back halves, `radial-gradient` rings and counter-scaled orbiting dots.
+- IntersectionObserver for reveals, counters, the process line and the current nav section; `requestAnimationFrame` for the cursor and parallax.
 - Hand-written grain overlay (inline SVG turbulence), CSS grid layouts, `clamp()` type scale.
 - Accessibility: skip link, focus-visible rings, semantic landmarks, alt text, reduced-motion fallback, `<noscript>` fallback for every JS-driven reveal.
 
@@ -66,8 +76,8 @@ Static HTML, CSS and vanilla JS — no framework, no build step.
 ```
 index.html          markup + project data
 css/fonts.css       self-hosted @font-face declarations
-css/styles.css      design tokens, layout, motion
-js/app.js           loader, reveals, filters, cursor, parallax
+css/styles.css      design tokens, themes, layout, motion
+js/app.js           loader, theme, reveals, filters, cursor, parallax
 assets/img/         portrait, 13 project screenshots, OG image
 assets/fonts/       woff2 files
 screenshots/        README screenshots
