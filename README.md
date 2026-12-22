@@ -65,6 +65,7 @@ More mobile views: [work](screenshots/mobile-02-work.jpg) · [skills](screenshot
 Static HTML, CSS and vanilla JS — no framework, no build step.
 
 - Self-hosted variable fonts (Inter Tight, Instrument Serif, JetBrains Mono), subset to Latin: 237 KB total.
+- Cache busting: `css/styles.css?v=N` and `js/app.js?v=N` in `index.html` — bump both when you change either file (the headers in `vercel.json` revalidate them anyway).
 - Theme: CSS custom properties on `[data-theme]`, an inline head script that sets the attribute before paint, `localStorage` persistence and a short global colour transition when switching.
 - Rings: absolutely positioned planes with `rotate() scaleY()` to fake the tilt, `clip-path` to split front and back halves, `radial-gradient` rings and counter-scaled orbiting dots.
 - IntersectionObserver for reveals, counters, the process line and the current nav section; `requestAnimationFrame` for the cursor and parallax.
