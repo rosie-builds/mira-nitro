@@ -1,6 +1,6 @@
 # Mira Nitro — portfolio
 
-A personal portfolio for a full-stack engineer and interface designer: English-first, motion-led, and built around twenty live client sites rather than mockups.
+A personal portfolio for a full-stack engineer and interface designer: English-first, motion-led, and built around thirty-one live client sites rather than mockups.
 
 **Live:** https://mira-nitro.vercel.app
 
@@ -14,7 +14,7 @@ A personal portfolio for a full-stack engineer and interface designer: English-f
 - **Light and dark theme** — one toggle in the nav, a knob that slides between a sun and a moon. The choice is saved in `localStorage`, otherwise it follows the OS preference, and it is applied before first paint so there is no flash. The dark palette flips the paper and ink tokens while keeping the same single electric blue.
 - **Skills** — eighteen tools in three columns (Frontend / Backend & data / Craft & delivery) with bars that fill on scroll, a chip cloud of eighteen more, and a "right now" card.
 - **Kinetic hero** — split-line type reveal, multiply-blended portrait cutout, mouse parallax, scroll parallax on the portrait stage, orbiting dots, floating stat card and a soft accent aura.
-- **Twenty project cards** with real screenshots of the live sites, sector filters (Corporate / Platforms / Commerce / Culture / Education / Health), cursor-following 3D tilt, a light sweep on hover and a custom "View site" cursor.
+- **Thirty-one project cards** with real screenshots of the live sites, sector filters (Corporate / Platforms / Commerce / Culture / Education / Health), cursor-following 3D tilt, a light sweep on hover and a custom "View site" cursor.
 - **Two marquees** — the tech strip, and a reversed serif band of the industries worked in.
 - **About** — sticky portrait, principles list.
 - **Process** — four steps over a hairline that draws itself as you scroll.
@@ -66,6 +66,17 @@ More mobile views: [work](screenshots/mobile-02-work.jpg) · [skills](screenshot
 | Kestrel Markets | Trading platform concept | https://kestrel-markets-rust.vercel.app |
 | Meera | Hypermarket | https://meera-hypermarket.vercel.app |
 | Half Light | Film production | https://half-light-7777-c345.vercel.app |
+| LAMIA Atelier | Fashion atelier & storefront | https://rosie-builds.github.io/lamia-atelier/ |
+| AZURA Airport | International airport | https://azura-henna.vercel.app |
+| AZAL | Resorts & hospitality | https://azal-lyart.vercel.app |
+| Avora Energy | Energy group | https://avora-energy.vercel.app |
+| Aurelis Air | Airline | https://aurelis-air.vercel.app |
+| Aureon | Electric cars | https://aureon-motors-three.vercel.app |
+| Ashford Private Bank | Private banking | https://ashford-private-bank.vercel.app |
+| Cedarline | Engineering studio | https://cedarline-tau.vercel.app |
+| Alder | Kitchen design & build | https://alder-kitchens-7777-c345.vercel.app |
+| Alder 3D | 3D kitchen planner (PWA) | https://alder-kitchens-3d.vercel.app |
+| Mirsad | Arabic security console | https://mirsad-7777-c345.vercel.app |
 
 ## Tech
 
@@ -86,7 +97,7 @@ index.html          markup + project data
 css/fonts.css       self-hosted @font-face declarations
 css/styles.css      design tokens, themes, layout, motion
 js/app.js           loader, theme, reveals, filters, cursor, parallax
-assets/img/         portrait, 20 project screenshots, OG image
+assets/img/         portrait, 31 project screenshots, OG image
 assets/fonts/       woff2 files
 screenshots/        README screenshots
 ```
